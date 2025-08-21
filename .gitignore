@@ -4,12 +4,6 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Build outputs
-dist/
-build/
-.next/
-out/
-
 # Environment variables
 .env
 .env.local
@@ -30,17 +24,10 @@ Thumbs.db
 # Logs
 *.log
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
+# Sanity specific
+.sanity/
+dist/
+build/
 
 # Coverage directory used by tools like istanbul
 coverage/
-
-# Embedded git repository
-blm-consult/
-
-# Sanity studio build
-.sanity/
